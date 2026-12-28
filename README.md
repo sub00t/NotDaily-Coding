@@ -1,2 +1,2 @@
-# Daily-Cpp
-A structured repository for a complete C++ revision from the ground up. Refreshing core fundamentals and Object-Oriented Programming through daily practice.
+# NotDaily-Coding
+A structured repository for a complete programming revision from the ground up. Refreshing core fundamentals and Object-Oriented Programming at a steady pace
